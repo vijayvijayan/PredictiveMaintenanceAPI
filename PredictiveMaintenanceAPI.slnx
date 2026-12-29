@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PredictiveMaintenanceAPI/PredictiveMaintenanceAPI.csproj" />
+  <Project Path="PredictiveMaintenanceDataAccess/PredictiveMaintenanceDataAccess.csproj" />
+  <Project Path="PredictiveMaintenanceModels/PredictiveMaintenanceModels.csproj" />
+  <Project Path="PredictiveMaintenanceUtility/PredictiveMaintenanceUtility.csproj" />
+</Solution>

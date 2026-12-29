@@ -1,0 +1,6 @@
+@PredictiveMaintenanceAPI_HostAddress = http://localhost:5048
+
+GET {{PredictiveMaintenanceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
